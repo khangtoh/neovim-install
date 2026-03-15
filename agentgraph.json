@@ -1,0 +1,30 @@
+{
+  "agentgraph": "0.1",
+  "name": "neovim-install",
+  "version": "1.0.0",
+  "description": "Install and configure Neovim + LazyVim on macOS, Linux, or WSL.",
+  "skill": "setup-lazyvim",
+  "invoke": "/setup-lazyvim",
+  "author": {
+    "name": "khangtoh",
+    "github": "khangtoh"
+  },
+  "repository": "https://github.com/khangtoh/neovim-install",
+  "homepage": "https://www.lazyvim.org",
+  "license": "MIT",
+  "tags": ["devtools", "editor", "neovim", "lazyvim"],
+  "keywords": ["vim", "neovim", "lazyvim", "editor", "ide"],
+  "category": "devtools",
+  "platforms": ["macos", "linux", "wsl"],
+  "requires": {
+    "claude_code": ">=1.0.0",
+    "tools": ["Bash"]
+  },
+  "install": {
+    "clone": "git clone https://github.com/khangtoh/neovim-install.git ~/.claude/skills/neovim-install",
+    "setup": "cd ~/.claude/skills/neovim-install && ./setup-skill.sh",
+    "claude_prompt": "Install neovim-install: run git clone https://github.com/khangtoh/neovim-install.git ~/.claude/skills/neovim-install && cd ~/.claude/skills/neovim-install && ./setup-skill.sh"
+  },
+  "dependencies": [],
+  "deprecated": false
+}
